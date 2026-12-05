@@ -1,4 +1,14 @@
 <p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:25D366,100:075E54&height=240&section=header&text=waplus&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=WhatsApp%20Bot%20Developer%20Toolkit&descAlignY=58&descSize=18"
+    alt="Animated waplus banner"
+    width="100%"
+  />
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=25D366&center=true&vCenter=true&width=600&lines=waplus;WhatsApp+Bot+Developer+Toolkit;Typed.+Fast.+Extensible." alt="Animated waplus heading" />
+</p>
+<p align="center">
   <img src="https://img.shields.io/badge/waplus-v0.3.0-0f766e?style=for-the-badge" alt="waplus v0.3.0" />
   <img src="https://img.shields.io/badge/Baileys-Powered-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys" />
   <img src="https://img.shields.io/badge/Multi--Fork-musteqeem_|_plogme_|_xadon-000?style=for-the-badge" alt="Multi-fork" />
@@ -1059,4 +1069,13 @@ MIT © **XADONITE**
 
 <p align="center">
   Ship bots that feel premium.
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:25D366,100:3178C6&text=Built+with+waplus&fontSize=28&fontColor=ffffff&animation=twinkling" alt="Animated footer" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:075E54,50:128C7E,100:25D366&height=140&section=footer&text=Built%20for%20WhatsApp%20Bots&fontSize=32&fontColor=FFFFFF&animation=twinkling" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:075E54,50:128C7E,100:25D366&height=140&section=footer&text=Built%20for%20WhatsApp%20Bots&fontSize=32&fontColor=FFFFFF&animation=twinkling" alt="Built for WhatsApp Bots" width="100%" />
+  </picture>
 </p>
