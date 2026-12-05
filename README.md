@@ -1071,7 +1071,7 @@ MIT © **XADONITE**
   Ship bots that feel premium.
 </p>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:25D366,100:3178C6&text=Built+with+waplus&fontSize=28&fontColor=ffffff&animation=twinkling" alt="Animated footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:25D366,100:3178C6&text=Built+by+Musteqeem&fontSize=28&fontColor=ffffff&animation=twinkling" alt="Animated footer" />
 </p>
 <p align="center">
   <picture>
