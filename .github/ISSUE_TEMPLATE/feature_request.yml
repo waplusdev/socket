@@ -1,0 +1,62 @@
+name: Feature request
+description: Suggest a focused improvement for waplus.
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape waplus. Please search existing issues first and explain the user problem before proposing an implementation.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: "What are you trying to do, and what is difficult or missing today?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: "Describe the behavior or API you would like. Include a small TypeScript example if useful."
+      render: ts
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: "What workarounds, existing waplus helpers, or external tools have you tried?"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Core utilities
+        - Messages or media
+        - Commands, guards, or pipeline
+        - Groups, channels, or status
+        - Scrapers or URL handling
+        - API or integrations
+        - Documentation
+        - Testing or developer experience
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and security considerations
+      description: "Mention Node.js, Baileys-compatible providers, API stability, privacy, rate limits, or other constraints that matter."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I have searched existing issues.
+          required: true
+        - label: This request is focused on one related improvement.
+          required: true
+        - label: I have not included credentials, authentication state, private messages, or personal media.
+          required: true
