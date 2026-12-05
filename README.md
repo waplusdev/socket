@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="./your-image.png" alt="Project banner" width="100%" />
+</p>
+<p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:25D366,100:075E54&height=240&section=header&text=waplus&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=WhatsApp%20Bot%20Developer%20Toolkit&descAlignY=58&descSize=18"
     alt="Animated waplus banner"
