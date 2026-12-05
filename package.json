@@ -1,0 +1,93 @@
+{
+  "name": "waplus",
+  "version": "0.3.0",
+  "description": "Typed WhatsApp bot utilities and a secure, extensible scraper runtime for Node.js.",
+  "author": "xadonite",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm test && npm run typecheck && npm run build"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "whatsapp-bot",
+    "bot",
+    "waplus",
+    "whatsapp-web",
+    "multi-device",
+    "jid",
+    "sticker",
+    "newsletter",
+    "channels",
+    "scraper",
+    "open-graph",
+    "nigeria",
+    "automation",
+    "whatsapp-api",
+    "scraper-hub",
+    "scraper-plugin",
+    "ssrf-protection",
+    "bounded-concurrency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musteqeem/waplus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/waplusdev/waplus-api/issues"
+  },
+  "homepage": "https://github.com/musteqeem/waplus#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@whiskeysockets/baileys": ">=6.0.0",
+    "@musteqeem/baileys": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^5.1.1"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  },
+  "peerDependenciesMeta": {
+    "@whiskeysockets/baileys": {
+      "optional": true
+    },
+    "@musteqeem/baileys": {
+      "optional": true
+    }
+  }
+}
