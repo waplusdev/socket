@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./your-image.png" alt="Project banner" width="100%" />
+  <img src="./image/waplus-social-preview-1280x640.png" alt="Project banner" width="100%" />
 </p>
 <p align="center">
   <img
