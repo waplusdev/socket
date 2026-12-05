@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+auth/
+auth_info_baileys/
+creds.json
+app-state-sync-key-*.json
+vendor-scrapers/
+*.tgz
